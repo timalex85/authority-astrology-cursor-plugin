@@ -1,8 +1,8 @@
 {
   "name": "authority-astrology",
   "displayName": "Authority Astrology: Birth Chart Calculator",
-  "version": "1.0.2",
-  "description": "Calculate your birth chart and explore planets, houses and aspects with Swiss Ephemeris. Compare relationships with synastry and composite charts; explore transits, progressions, solar, lunar and Saturn returns, relocation and astrocartography. Ask your assistant to explain the results in plain language. Start with your birth details, or connect to use saved profiles and save new charts. Exact, approximate and unknown birth times are handled explicitly.",
+  "version": "1.0.3",
+  "description": "Calculate your birth chart and explore planets, houses and aspects. Compare relationships with synastry and composite charts; explore transits, progressions, solar, lunar and Saturn returns, relocation and astrocartography. Ask your assistant to explain the results in plain language. Start with your birth details, or connect to use saved profiles and save new charts. Exact, approximate and unknown birth times are handled explicitly.",
   "author": {
     "name": "Zilla Apps",
     "email": "support@authorityastrology.com"
@@ -19,6 +19,6 @@
     "transits",
     "solar-return",
     "astrocartography",
-    "Swiss-Ephemeris"
+    "birth-charts"
   ]
 }

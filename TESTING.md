@@ -11,7 +11,7 @@ contacted. No local command, hook or installer should run.
 1. Ask: "Calculate a sample birth chart for 1 January 2000 at 12:00 UTC,
    latitude 51.4779, longitude 0. The time is exact. Show the raw placements,
    houses and aspects."
-2. Expect validation and a Swiss Ephemeris calculation. Follow
+2. Expect validation and a chart calculation. Follow
    manifests/pagination to retrieve the requested data. Distinguish the
    service's numerical output from the assistant's interpretation.
 3. Repeat with an unknown birth time. Preserve UNKNOWN and clearly explain

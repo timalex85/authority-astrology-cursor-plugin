@@ -4,7 +4,7 @@ For Cursor and Grok Bot.
 
 <img src="assets/icon.png" alt="Authority Astrology: Birth Chart Calculator icon" width="72" height="72">
 
-Your birth chart, relationships and planetary cycles, explored with your assistant with Swiss Ephemeris calculations.
+Your birth chart, relationships and planetary cycles, explored with your assistant.
 
 ![Authority Astrology: Birth Chart Calculator: illustrated feature overview](assets/feature-overview.png)
 
@@ -28,7 +28,7 @@ Your birth chart, relationships and planetary cycles, explored with your assista
 
 This package can prompt for an account connection when enabled. Public service endpoints also support anonymous discovery; connected workflows use your existing permissions.
 
-Swiss Ephemeris supplies chart calculations; your assistant supplies any interpretation. Exact, approximate and unknown birth times stay distinct. Astrology is for reflection and entertainment. The visual illustrates a synthetic sample chart for 1 January 2000 at 12:00 UTC in Greenwich.
+Authority Astrology calculates the chart. Your assistant explains the results. Exact, approximate and unknown birth times stay distinct. Astrology is for reflection and entertainment. The visual illustrates a synthetic sample chart for 1 January 2000 at 12:00 UTC in Greenwich.
 
 ## Install and connect
 
@@ -136,5 +136,5 @@ credentials, private records or real birth details.
 ## License
 
 The plugin files are MIT licensed. No hosted application code, database
-contents, Swiss Ephemeris binaries or calculation datasets are distributed here.
+contents, calculation engine binaries or calculation datasets are distributed here.
 Hosted services and their data remain subject to their own terms.

@@ -1,6 +1,6 @@
 ---
 name: calculate-astrology
-description: Calculate birth charts, chart comparisons, transits, returns and other supported astrology charts using Authority Astrology. Use for chart calculations and explanations grounded in complete raw Swiss Ephemeris results.
+description: Calculate birth charts, chart comparisons, transits, returns and other supported astrology charts using Authority Astrology. Use for chart calculations and explanations grounded in complete raw chart results.
 ---
 
 Use the Authority Astrology tools for numerical chart data. The server returns raw calculations, not interpretations or compatibility scores. Explain only what the returned data supports, and distinguish your interpretation from the engine's calculated positions. Astrology is for reflection and entertainment; do not present it as established prediction or professional advice.
